@@ -35,8 +35,8 @@ const Talha = {
 
 ### ✍️Qoute of the day:
 <!-- ![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical) -->
-### <blockquote>&ldquo;A golden cage is still just a cage.&rdquo; &mdash; <footer>Anita Krizzan</footer></blockquote>
+### <blockquote>&ldquo;Don&#039;t be pushed around by the fears in your mind. Be led by the dreams in your heart.&rdquo; &mdash; <footer>Colin R. Davis</footer></blockquote>
 ---
 ![](https://visitcount.itsvg.in/api?id=talha442&icon=1&color=1)
 
-`Last Updated: 12/1/2026, 2:20:16 PM`
+`Last Updated: 12/2/2026, 8:08:23 PM`
