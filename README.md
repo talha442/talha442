@@ -35,8 +35,8 @@ const Talha = {
 
 ### ✍️Qoute of the day:
 <!-- ![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical) -->
-### <blockquote>&ldquo;Don&#039;t be pushed around by the fears in your mind. Be led by the dreams in your heart.&rdquo; &mdash; <footer>Colin R. Davis</footer></blockquote>
+### <blockquote>&ldquo;Most of the evil in this world is done by people with good intentions.&rdquo; &mdash; <footer>T.S. Eliot</footer></blockquote>
 ---
 ![](https://visitcount.itsvg.in/api?id=talha442&icon=1&color=1)
 
-`Last Updated: 12/2/2026, 8:08:23 PM`
+`Last Updated: 12/3/2026, 11:48:52 PM`
