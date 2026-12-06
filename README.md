@@ -35,8 +35,8 @@ const Talha = {
 
 ### ✍️Qoute of the day:
 <!-- ![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical) -->
-### <blockquote>&ldquo;Identification with our mind causes thought to become compulsive.&rdquo; &mdash; <footer>Eckhart Tolle</footer></blockquote>
+### <blockquote>&ldquo;Human behavior flows from three main sources: desire, emotion, and knowledge.&rdquo; &mdash; <footer>Plato</footer></blockquote>
 ---
 ![](https://visitcount.itsvg.in/api?id=talha442&icon=1&color=1)
 
-`Last Updated: 12/5/2026, 6:03:16 AM`
+`Last Updated: 12/6/2026, 5:52:12 AM`
