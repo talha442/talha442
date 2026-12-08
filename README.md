@@ -35,8 +35,8 @@ const Talha = {
 
 ### ✍️Qoute of the day:
 <!-- ![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical) -->
-### <blockquote>&ldquo;Human behavior flows from three main sources: desire, emotion, and knowledge.&rdquo; &mdash; <footer>Plato</footer></blockquote>
+### <blockquote>&ldquo;Problems remain as problems because people are busy defending them rather than finding solutions.&rdquo; &mdash; <footer>Celestine Chua</footer></blockquote>
 ---
 ![](https://visitcount.itsvg.in/api?id=talha442&icon=1&color=1)
 
-`Last Updated: 12/6/2026, 5:52:12 AM`
+`Last Updated: 12/8/2026, 9:52:26 AM`
