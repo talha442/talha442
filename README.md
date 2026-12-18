@@ -35,8 +35,8 @@ const Talha = {
 
 ### ✍️Qoute of the day:
 <!-- ![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical) -->
-### <blockquote>&ldquo;There is no medicine like hope, no incentive so great, and no tonic so powerful as expectation of something tomorrow.&rdquo; &mdash; <footer>Orison Swett Marden</footer></blockquote>
+### <blockquote>&ldquo;To bear trials with a calm mind robs misfortune of its strength and burden.&rdquo; &mdash; <footer>Seneca</footer></blockquote>
 ---
 ![](https://visitcount.itsvg.in/api?id=talha442&icon=1&color=1)
 
-`Last Updated: 12/17/2026, 4:41:47 AM`
+`Last Updated: 12/18/2026, 3:58:05 AM`
