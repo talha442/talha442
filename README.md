@@ -35,8 +35,8 @@ const Talha = {
 
 ### ✍️Qoute of the day:
 <!-- ![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical) -->
-### <blockquote>&ldquo;There are dark shadows on the earth, but its lights are stronger in the contrast.&rdquo; &mdash; <footer>Charles Dickens</footer></blockquote>
+### <blockquote>&ldquo;The moment you stop to think about whether you love someone, you&#039;ve already stopped loving that person forever.&rdquo; &mdash; <footer>Carlos Ruiz Zafon</footer></blockquote>
 ---
 ![](https://visitcount.itsvg.in/api?id=talha442&icon=1&color=1)
 
-`Last Updated: 12/21/2026, 3:59:39 AM`
+`Last Updated: 12/22/2026, 5:37:10 AM`
