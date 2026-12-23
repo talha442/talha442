@@ -35,8 +35,8 @@ const Talha = {
 
 ### ✍️Qoute of the day:
 <!-- ![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical) -->
-### <blockquote>&ldquo;The moment you stop to think about whether you love someone, you&#039;ve already stopped loving that person forever.&rdquo; &mdash; <footer>Carlos Ruiz Zafon</footer></blockquote>
+### <blockquote>&ldquo;There will always be suffering. But we must not suffer over the suffering.&rdquo; &mdash; <footer>Alan Watts</footer></blockquote>
 ---
 ![](https://visitcount.itsvg.in/api?id=talha442&icon=1&color=1)
 
-`Last Updated: 12/22/2026, 5:37:10 AM`
+`Last Updated: 12/23/2026, 4:50:22 AM`
