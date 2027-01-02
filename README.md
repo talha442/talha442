@@ -35,8 +35,8 @@ const Talha = {
 
 ### ✍️Qoute of the day:
 <!-- ![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical) -->
-### <blockquote>&ldquo;We are like islands in the sea, separate on the surface but connected in the deep.&rdquo; &mdash; <footer>William James</footer></blockquote>
+### <blockquote>&ldquo;There are people who have money and people who are rich.&rdquo; &mdash; <footer>Coco Chanel</footer></blockquote>
 ---
 ![](https://visitcount.itsvg.in/api?id=talha442&icon=1&color=1)
 
-`Last Updated: 1/1/2027, 5:26:02 AM`
+`Last Updated: 1/2/2027, 4:53:39 AM`
